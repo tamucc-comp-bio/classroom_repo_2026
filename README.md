@@ -264,7 +264,7 @@ I will issue a Final Exam in much the same way I have issued assignments, in a M
 
 * [Final Exam (Python) Due 12/7/2026 11:59 pm](https://forms.cloud.microsoft/r/uYHNJTdBgQ)  
 
-* [Final Exam Extra Credit Due 12/7/2026 11:59 pm](https://classroom50.org/tamucc-comp-bio-assignments/comp-bio-skills-2026/assignments/final-exam-xc/accept)  
+* [Final Exam Extra Credit Due 12/7/2026 11:59 pm]()  
 
 
 
