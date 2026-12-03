@@ -205,11 +205,13 @@ This is the end of the hidden section
 
 <!-- This is a hidden comment. It will not be visible in the rendered markdown. 
 
-<details><summary>SECTION 3. PROGRAMMING WITH PYTHON</summary>
-<p>
+
 
 -->
 
+<details><summary>SECTION 3. PROGRAMMING WITH PYTHON</summary>
+<p>
+	
 ### SECTION 3. PROGRAMMING WITH PYTHON
 
 * [11/06  Week10 Basic Python Programming I](lectures/lecture10.md)
@@ -225,10 +227,12 @@ This is the end of the hidden section
 
 ---
 
-<!-- This is a hidden comment. It will not be visible in the rendered markdown. 
-
 </p>
 </details>
+
+<!-- This is a hidden comment. It will not be visible in the rendered markdown. 
+
+
 
 </p>
 </details>
@@ -237,7 +241,10 @@ This is the end of the hidden section
 
 <details><summary>FINAL EXAM: "Welcome to the Desert of the Real"</summary>
 <p>
-	
+
+</p>
+</details>
+
 ### FINAL EXAM: "Welcome to the Desert of the Real"
 
 We have spent the semester learning:
@@ -253,17 +260,16 @@ We have spent the semester learning:
 #### Undergraduates:  
 I will issue a Final Exam in much the same way I have issued assignments, in a MS Form and a Repo. You can use all resources at your disposal to complete the exam and extra credit.
 
-* [Final Exam (Python) Due 12/7/2026 11:59 pm]()  
+* [Final Exam (Python) Due 12/7/2026 11:59 pm](https://forms.cloud.microsoft/r/uYHNJTdBgQ)  
 
-* [Final Exam Extra Credit Due 12/7/2026 11:59 pm]()  
+* [Final Exam Extra Credit Due 12/7/2026 11:59 pm](https://classroom50.org/tamucc-comp-bio-assignments/comp-bio-skills-2026/assignments/final-exam-xc/accept)  
 
 
 
 #### Graduate Students
 Your "final" is completing your independent project by pushing the last changes to your repo by 12/10/2026 9:45 pm.  Graduate students have a presentation also on Friday Dec 4 at 1:45PM in the CCH 206 (same as the lectures).  Undergrads are invited to attend.   
 
-</p>
-</details>
+
 
 
 
