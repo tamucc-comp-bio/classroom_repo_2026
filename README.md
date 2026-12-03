@@ -223,12 +223,12 @@ This is the end of the hidden section
     * [Assignment 12, Due 12/2/2026](https://classroom50.org/tamucc-comp-bio-assignments/comp-bio-skills-2026/assignments/assignment-12/accept)
 
 
-
+</p>
+</details>
 
 ---
 
-</p>
-</details>
+
 
 <!-- This is a hidden comment. It will not be visible in the rendered markdown. 
 
