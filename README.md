@@ -165,6 +165,8 @@ This is the end of the hidden section
      
 * [10/30 Week09 R Markdown](lectures/lecture09new.md)
 
+  * [List of Course Deliverables Prior to Exam 2](assignments/section_02_deliverables.md)
+
   * [Exam 2 Part 1, Due 11/06/2026](https://forms.office.com/r/yEyDY7DRts)
 	* [Exam 2 Part 1 (Outside TAMUCC)](https://forms.office.com/r/TycAwVuDEW)
 
@@ -221,6 +223,8 @@ This is the end of the hidden section
 
 * [11/20  Week12 Scientific Computing](lectures/lecture12.md)
     * [Assignment 12, Due 12/2/2026](https://classroom50.org/tamucc-comp-bio-assignments/comp-bio-skills-2026/assignments/assignment-12/accept)
+	* [List of Course Deliverables Prior to Exam 3](assignments/section_03_deliverables.md)
+
 
 
 </p>
